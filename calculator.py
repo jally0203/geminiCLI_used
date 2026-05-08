@@ -48,7 +48,7 @@ class CalculatorFrame(wx.Frame):
                 return
             try:
                 # Use eval carefully - for a simple calculator it's usually acceptable 
-                # but in production you'd use a parser.
+                # but in production you'd use a math expression parser.
                 result = str(eval(current_value))
                 self.display.SetValue(result)
             except Exception:

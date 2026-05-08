@@ -30,7 +30,7 @@ jobs:
       - name: Build with PyInstaller
         run: |
           # Pointing to the calculator script
-          pyinstaller --onefile --windowed --name "Calculator" calculator/calculator.py
+          pyinstaller --onefile --windowed --name "Calculator" calculator.py
 
       - name: Create Release
         uses: softprops/action-gh-release@v2
